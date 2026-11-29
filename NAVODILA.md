@@ -61,7 +61,7 @@ Ko boste kupili lastno domeno (npr. `keramika-alea.si`):
 ## 4. Kako deluje kontaktni obrazec (Brez zalednega strežnika)
 
 Zaradi popolne skladnosti z GDPR (brez shranjevanja podatkov strank na neznanih strežnikih in brez tveganja vdora) kontaktni obrazec uporablja **nativno `mailto:` povezavo**:
-- Ko stranka izpolni obrazec in klikne »Odpri e-poštni program«, se ji v njenem napravi (telefonu ali računalniku) samodejno odpre privzeti e-poštni odjemalec (Outlook, Apple Mail, Gmail app ipd.) z vnaprej izpolnjenim prejemnikom (`keramica.alea@gmail.com`), zadevo ter besedilom sporočila.
+- Ko stranka izpolni obrazec in klikne »Odpri e-poštni program«, se ji v njenem napravi (telefonu ali računalniku) samodejno odpre privzeti e-poštni odjemalec (Outlook, Apple Mail, Gmail app ipd.) z vnaprej izpolnjenim prejemnikom (`keramika.alea@gmail.com`), zadevo ter besedilom sporočila.
 - Stranka sporočilo le še pošlje.
 - **Prednost:** Nobeni osebni podatki strank se ne zbirajo na spletnem strežniku, zato ni potrebe po zapletenih pogodbah o obdelavi podatkov za kontaktni obrazec.
 

@@ -9,7 +9,7 @@ with open(os.path.join(BASE, "assets/img/manifest.json"), encoding="utf-8") as f
 
 PHONE = "051 607 455"
 TEL = "+38651607455"
-MAIL = "keramica.alea@gmail.com"
+MAIL = "keramika.alea@gmail.com"
 ADDR = "Preglov trg 1, 1000 Ljubljana"
 
 CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>'
@@ -454,7 +454,7 @@ jsonld = '''<script type="application/ld+json">
   "legalName": "KERAMIKA ALEA, zaključna gradbena dela, Milenko Savić s.p.",
   "description": "Keramičarstvo, zidarska dela in vodovodne inštalacije. Prenova kopalnic, polaganje ploščic, kuhinje in poslovni prostori v Ljubljani in okolici.",
   "telephone": "+38651607455",
-  "email": "keramica.alea@gmail.com",
+  "email": "keramika.alea@gmail.com",
   "image": "assets/img/brand/og.jpg",
   "address": {
     "@type": "PostalAddress",
@@ -943,7 +943,7 @@ kontakt_body = f'''<main id="vsebina">
 open(os.path.join(BASE, "kontakt.html"), "w", encoding="utf-8").write(
     shell(
         "Kontakt – Keramika Alea | Preglov trg 1, Ljubljana",
-        "Kontakt: 051 607 455, keramica.alea@gmail.com. Preglov trg 1, 1000 Ljubljana. Pošljite povpraševanje za prenovo kopalnice ali polaganje ploščic.",
+        "Kontakt: 051 607 455, keramika.alea@gmail.com. Preglov trg 1, 1000 Ljubljana. Pošljite povpraševanje za prenovo kopalnice ali polaganje ploščic.",
         kontakt_body,
         active="kontakt.html",
     )
