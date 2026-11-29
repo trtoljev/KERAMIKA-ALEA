@@ -1,0 +1,16 @@
+{
+  "name": "Keramika Alea",
+  "short_name": "Keramika Alea",
+  "description": "Keramičarstvo, prenova kopalnic in polaganje ploščic v Ljubljani in okolici.",
+  "lang": "sl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
+  "icons": [
+    { "src": "assets/img/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/brand/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

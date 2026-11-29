@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap dodajte po objavi domene, npr.:
+# Sitemap: https://vasa-domena.si/sitemap.xml

@@ -1,0 +1,211 @@
+[
+ {
+  "slug": "kopalnica-nisa",
+  "cat": "kopalnice",
+  "alt": "Vgradna niša v velikoformatnih ploščicah z marmornim vzorcem",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#bdbebc",
+  "bytes": 49768
+ },
+ {
+  "slug": "kopalnica-geberit",
+  "cat": "kopalnice",
+  "alt": "Kopalnica z marmornimi ploščicami in vgradnim kotličkom Geberit",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#bdbcba",
+  "bytes": 57482
+ },
+ {
+  "slug": "detalj-nisa",
+  "cat": "izvedba",
+  "alt": "Detajl izreza in utora za vgradno nišo",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#b1b2b0",
+  "bytes": 32488
+ },
+ {
+  "slug": "izvedba-podboj",
+  "cat": "izvedba",
+  "alt": "Polaganje ploščic okoli podboja vrat",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#746d5f",
+  "bytes": 45778
+ },
+ {
+  "slug": "poslovni-sanitarije",
+  "cat": "poslovni",
+  "alt": "Sanitarije v poslovnem prostoru, obložene z marmornimi ploščicami",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#ad9682",
+  "bytes": 42012
+ },
+ {
+  "slug": "kopalnica-umivalnik-tus",
+  "cat": "kopalnice",
+  "alt": "Končana kopalnica z umivalnikom, ogledalom in tušem",
+  "w": 758,
+  "h": 1600,
+  "cw": 758,
+  "ch": 948,
+  "color": "#9a9691",
+  "bytes": 52230
+ },
+ {
+  "slug": "poslovni-fasada",
+  "cat": "poslovni",
+  "alt": "Oblaganje večnadstropne fasade s ploščicami na odrih",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#786b69",
+  "bytes": 138406
+ },
+ {
+  "slug": "kopalnica-marmor",
+  "cat": "kopalnice",
+  "alt": "Ozka kopalnica v marmornem vzorcu",
+  "w": 758,
+  "h": 1600,
+  "cw": 758,
+  "ch": 948,
+  "color": "#8e8b88",
+  "bytes": 60520
+ },
+ {
+  "slug": "poslovni-tla",
+  "cat": "poslovni",
+  "alt": "Polaganje talnih ploščic z distančniki na večji površini",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#767678",
+  "bytes": 108820
+ },
+ {
+  "slug": "izvedba-tla",
+  "cat": "izvedba",
+  "alt": "Polaganje temnih talnih ploščic",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#898381",
+  "bytes": 210252
+ },
+ {
+  "slug": "kopalnica-tus",
+  "cat": "kopalnice",
+  "alt": "Walk-in tuš z bež ploščicami",
+  "w": 758,
+  "h": 1600,
+  "cw": 758,
+  "ch": 948,
+  "color": "#9e9b99",
+  "bytes": 107646
+ },
+ {
+  "slug": "kopalnica-ogledalo",
+  "cat": "kopalnice",
+  "alt": "Kopalnica z visečim umivalnikom in ogledalom",
+  "w": 757,
+  "h": 1600,
+  "cw": 757,
+  "ch": 946,
+  "color": "#8d8b85",
+  "bytes": 44258
+ },
+ {
+  "slug": "izvedba-mozaik",
+  "cat": "izvedba",
+  "alt": "Polaganje mozaika in priprava podlage",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#937e72",
+  "bytes": 205630
+ },
+ {
+  "slug": "kopalnica-tus-marmor",
+  "cat": "kopalnice",
+  "alt": "Tuš v marmornih ploščicah",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#a39283",
+  "bytes": 60536
+ },
+ {
+  "slug": "poslovni-prostor",
+  "cat": "poslovni",
+  "alt": "Temna tla v večjem poslovnem prostoru",
+  "w": 1197,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#716f6c",
+  "bytes": 88886
+ },
+ {
+  "slug": "kopalnica-mozaik",
+  "cat": "kopalnice",
+  "alt": "Kopalnica s stenskim mozaikom in visečo sanitarijo",
+  "w": 758,
+  "h": 1600,
+  "cw": 758,
+  "ch": 948,
+  "color": "#8d8987",
+  "bytes": 103530
+ },
+ {
+  "slug": "detalj-umivalnik",
+  "cat": "kopalnice",
+  "alt": "Vgradni keramični umivalnik",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#87817b",
+  "bytes": 66262
+ },
+ {
+  "slug": "kuhinja",
+  "cat": "kuhinje",
+  "alt": "Kuhinjska stena in pult, obložena s ploščicami",
+  "w": 1600,
+  "h": 1197,
+  "cw": 760,
+  "ch": 570,
+  "color": "#8d8a86",
+  "bytes": 72538
+ },
+ {
+  "slug": "poslovni-tla-temna",
+  "cat": "poslovni",
+  "alt": "Dokončana tla s temnimi ploščicami",
+  "w": 1200,
+  "h": 1600,
+  "cw": 760,
+  "ch": 950,
+  "color": "#605e5b",
+  "bytes": 56236
+ }
+]
