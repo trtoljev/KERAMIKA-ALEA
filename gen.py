@@ -1,11 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Generira statične strani za Keramika Alea."""
-import json, os
+import hashlib, json, os
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(BASE, "assets/img/manifest.json"), encoding="utf-8") as f:
     IMGS = {i["slug"]: i for i in json.load(f)}
+
+def asset_version(rel):
+    """Kratek hash datoteke za prelom predpomnilnika ob vsaki spremembi."""
+    with open(os.path.join(BASE, rel), "rb") as fh:
+        return hashlib.md5(fh.read()).hexdigest()[:8]
+
+CSS_V = asset_version("assets/css/style.css")
+CONSENT_V = asset_version("assets/js/consent.js")
+SITE_V = asset_version("assets/js/site.js")
 
 PHONE = "051 607 455"
 TEL = "+38651607455"
@@ -46,17 +55,21 @@ SHORT = {
     "detalj-umivalnik": "Vgradni keramični umivalnik",
     "kuhinja": "Kuhinjska stena in pult",
     "poslovni-tla-temna": "Dokončana tla s temnimi ploščicami",
-    "novi-projekt-20": "Kopalnica in detajli polaganja",
-    "novi-projekt-21": "Keramičarska dela v kopalnici",
-    "novi-projekt-22": "Izvedba prenove kopalnice",
-    "novi-projekt-23": "Polaganje ploščic v kopalnici",
-    "novi-projekt-24": "Moderna kopalnica in detajli",
-    "novi-projekt-25": "Dokončana kopalnica",
-    "novi-projekt-26": "Keramika in sanitarna oprema",
-    "novi-projekt-27": "Prenova v objektu",
-    "novi-projekt-28": "Polaganje ploščic v objektu",
-    "novi-projekt-29": "Zaključna gradbena dela",
-    "novi-projekt-30": "Poslovni prostor po prenovi",
+    "detalj-tus-grelec": "Detajl tuša in grelnega telesa",
+    "kopalnica-crni-marmor": "Kopalnica v črnem marmorju",
+    "kopalnica-tus-umivalnik": "Kopalnica s tušem in umivalnikom",
+    "kopalnica-kad-ogledalo": "Kopalnica s kadjo in osvetljenim ogledalom",
+    "kopalnica-bela-marmor": "Svetla kopalnica v marmornem vzorcu",
+    "poslovni-sanitarije-2": "Sanitarije v poslovnem prostoru",
+    "izvedba-polaganje": "Polaganje ploščic v kopalnici",
+    "kopalnica-led-ogledalo": "Moderna kopalnica z osvetljenim ogledalom",
+    "kopalnica-rjavi-marmor": "Tuš v rjavem marmorju",
+    "kopalnica-okno": "Kopalnica z oknom in visečo sanitarijo",
+    "kopalnica-tus-streha": "Tuš s strešnim oknom",
+    "kopalnica-marmor-vrata": "Marmorna kopalnica",
+    "kopalnica-tus-marmor-2": "Kopalnica s tušem v marmornih ploščicah",
+    "poslovni-sanitarije-3": "Sanitarije v poslovnem objektu",
+    "kopalnica-tapeta": "Kopalnica s cvetlično tapeto",
 }
 
 
@@ -97,9 +110,9 @@ def head(title, desc, extra=""):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/fraunces-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css">
-{extra}<script src="assets/js/consent.js" defer></script>
-<script src="assets/js/site.js" defer></script>
+<link rel="stylesheet" href="assets/css/style.css?v={CSS_V}">
+{extra}<script src="assets/js/consent.js?v={CONSENT_V}" defer></script>
+<script src="assets/js/site.js?v={SITE_V}" defer></script>
 </head>
 <body>'''
 
@@ -637,17 +650,21 @@ order = [
     ("izvedba-podboj", "izvedba"),
     ("kopalnica-mozaik", "kopalnice"),
     ("poslovni-tla-temna", "poslovni"),
-    ("novi-projekt-20", "kopalnice"),
-    ("novi-projekt-21", "kopalnice"),
-    ("novi-projekt-22", "kopalnice"),
-    ("novi-projekt-23", "kopalnice"),
-    ("novi-projekt-24", "kopalnice"),
-    ("novi-projekt-25", "kopalnice"),
-    ("novi-projekt-26", "kopalnice"),
-    ("novi-projekt-27", "poslovni"),
-    ("novi-projekt-28", "poslovni"),
-    ("novi-projekt-29", "poslovni"),
-    ("novi-projekt-30", "poslovni"),
+    ("kopalnica-crni-marmor", "kopalnice"),
+    ("kopalnica-bela-marmor", "kopalnice"),
+    ("detalj-tus-grelec", "kopalnice"),
+    ("kopalnica-kad-ogledalo", "kopalnice"),
+    ("poslovni-sanitarije-2", "poslovni"),
+    ("kopalnica-led-ogledalo", "kopalnice"),
+    ("izvedba-polaganje", "izvedba"),
+    ("kopalnica-tus-umivalnik", "kopalnice"),
+    ("kopalnica-rjavi-marmor", "kopalnice"),
+    ("kopalnica-okno", "kopalnice"),
+    ("kopalnica-tus-streha", "kopalnice"),
+    ("kopalnica-marmor-vrata", "kopalnice"),
+    ("kopalnica-tus-marmor-2", "kopalnice"),
+    ("poslovni-sanitarije-3", "poslovni"),
+    ("kopalnica-tapeta", "kopalnice"),
 ]
 assert sorted([s for s, _ in order]) == sorted(IMGS.keys()), "manjkajoče slike"
 

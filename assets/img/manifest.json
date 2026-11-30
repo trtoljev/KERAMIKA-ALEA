@@ -209,79 +209,107 @@
     "bytes": 56236
   },
   {
-    "slug": "novi-projekt-20",
+    "slug": "detalj-tus-grelec",
     "cat": "kopalnice",
-    "alt": "Kopalnica in detajli polaganja",
+    "alt": "Detajl tuša in grelnega telesa",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-21",
+    "slug": "kopalnica-crni-marmor",
     "cat": "kopalnice",
-    "alt": "Keramičarska dela v kopalnici",
+    "alt": "Kopalnica v črnem marmorju",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-22",
+    "slug": "kopalnica-tus-umivalnik",
     "cat": "kopalnice",
-    "alt": "Izvedba prenove kopalnice",
+    "alt": "Kopalnica s tušem in umivalnikom",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-23",
+    "slug": "kopalnica-kad-ogledalo",
     "cat": "kopalnice",
+    "alt": "Kopalnica s kadjo in osvetljenim ogledalom",
+    "cw": 760,
+    "ch": 950
+  },
+  {
+    "slug": "kopalnica-bela-marmor",
+    "cat": "kopalnice",
+    "alt": "Svetla kopalnica v marmornem vzorcu",
+    "cw": 760,
+    "ch": 950
+  },
+  {
+    "slug": "poslovni-sanitarije-2",
+    "cat": "poslovni",
+    "alt": "Sanitarije v poslovnem prostoru",
+    "cw": 760,
+    "ch": 950
+  },
+  {
+    "slug": "izvedba-polaganje",
+    "cat": "izvedba",
     "alt": "Polaganje ploščic v kopalnici",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-24",
+    "slug": "kopalnica-led-ogledalo",
     "cat": "kopalnice",
-    "alt": "Moderna kopalnica in detajli",
+    "alt": "Moderna kopalnica z osvetljenim ogledalom",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-25",
+    "slug": "kopalnica-rjavi-marmor",
     "cat": "kopalnice",
-    "alt": "Dokončana kopalnica",
+    "alt": "Tuš v rjavem marmorju",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-26",
+    "slug": "kopalnica-okno",
     "cat": "kopalnice",
-    "alt": "Keramika in sanitarna oprema",
+    "alt": "Kopalnica z oknom in visečo sanitarijo",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-27",
-    "cat": "poslovni",
-    "alt": "Prenova v objektu",
+    "slug": "kopalnica-tus-streha",
+    "cat": "kopalnice",
+    "alt": "Tuš s strešnim oknom",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-28",
-    "cat": "poslovni",
-    "alt": "Polaganje ploščic v objektu",
+    "slug": "kopalnica-marmor-vrata",
+    "cat": "kopalnice",
+    "alt": "Marmorna kopalnica",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-29",
-    "cat": "poslovni",
-    "alt": "Zaključna gradbena dela",
+    "slug": "kopalnica-tus-marmor-2",
+    "cat": "kopalnice",
+    "alt": "Kopalnica s tušem v marmornih ploščicah",
     "cw": 760,
     "ch": 950
   },
   {
-    "slug": "novi-projekt-30",
+    "slug": "poslovni-sanitarije-3",
     "cat": "poslovni",
-    "alt": "Poslovni prostor po prenovi",
+    "alt": "Sanitarije v poslovnem objektu",
+    "cw": 760,
+    "ch": 950
+  },
+  {
+    "slug": "kopalnica-tapeta",
+    "cat": "kopalnice",
+    "alt": "Kopalnica s cvetlično tapeto",
     "cw": 760,
     "ch": 950
   }

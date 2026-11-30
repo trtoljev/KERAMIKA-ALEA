@@ -168,7 +168,7 @@ h4 {
   padding-inline: var(--gutter);
 }
 .sr-only {
-  position: absolute;
+  position: fixed;
   width: 1px;
   height: 1px;
   padding: 0;
@@ -1867,6 +1867,16 @@ h4 {
 @media (max-width: 900px) {
   :root {
     --header-h: 70px;
+  }
+  /* Brez backdrop-filterja: sicer postane glava vsebnik za fiksni meni
+     in se meni na telefonih odpre le v višini glave (odrezan). */
+  .site-header {
+    background: var(--paper);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  body.nav-open .site-header {
+    z-index: 150;
   }
   .nav {
     position: fixed;
