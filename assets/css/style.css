@@ -1871,7 +1871,7 @@ h4 {
   .nav {
     position: fixed;
     inset: var(--header-h) 0 0;
-    z-index: 55;
+    z-index: 65;
     flex-direction: column;
     align-items: stretch;
     gap: 0.25rem;

@@ -46,6 +46,17 @@ SHORT = {
     "detalj-umivalnik": "Vgradni keramični umivalnik",
     "kuhinja": "Kuhinjska stena in pult",
     "poslovni-tla-temna": "Dokončana tla s temnimi ploščicami",
+    "novi-projekt-20": "Kopalnica in detajli polaganja",
+    "novi-projekt-21": "Keramičarska dela v kopalnici",
+    "novi-projekt-22": "Izvedba prenove kopalnice",
+    "novi-projekt-23": "Polaganje ploščic v kopalnici",
+    "novi-projekt-24": "Moderna kopalnica in detajli",
+    "novi-projekt-25": "Dokončana kopalnica",
+    "novi-projekt-26": "Keramika in sanitarna oprema",
+    "novi-projekt-27": "Prenova v objektu",
+    "novi-projekt-28": "Polaganje ploščic v objektu",
+    "novi-projekt-29": "Zaključna gradbena dela",
+    "novi-projekt-30": "Poslovni prostor po prenovi",
 }
 
 
@@ -626,6 +637,17 @@ order = [
     ("izvedba-podboj", "izvedba"),
     ("kopalnica-mozaik", "kopalnice"),
     ("poslovni-tla-temna", "poslovni"),
+    ("novi-projekt-20", "kopalnice"),
+    ("novi-projekt-21", "kopalnice"),
+    ("novi-projekt-22", "kopalnice"),
+    ("novi-projekt-23", "kopalnice"),
+    ("novi-projekt-24", "kopalnice"),
+    ("novi-projekt-25", "kopalnice"),
+    ("novi-projekt-26", "kopalnice"),
+    ("novi-projekt-27", "poslovni"),
+    ("novi-projekt-28", "poslovni"),
+    ("novi-projekt-29", "poslovni"),
+    ("novi-projekt-30", "poslovni"),
 ]
 assert sorted([s for s, _ in order]) == sorted(IMGS.keys()), "manjkajoče slike"
 
@@ -658,7 +680,7 @@ galerija_body = f'''<main id="vsebina">
     <div class="masonry masonry--grid">
 {gallery_items}
     </div>
-    <p class="lead" class="gallery-note">Fotografije so last Keramike Alea in prikazujejo naše izvedbe.</p>
+    <p class="lead gallery-note">Fotografije so last Keramike Alea in prikazujejo naše izvedbe.</p>
   </div>
 </section>
 
