@@ -1191,3 +1191,29 @@ open(os.path.join(BASE, "404.html"), "w", encoding="utf-8").write(
 )
 
 print("Strani generirane.")
+
+
+# ---------------------------------------------------------------- SITEMAP.XML
+pages = [
+    ("index.html", "1.0", "weekly"),
+    ("storitve.html", "0.9", "monthly"),
+    ("galerija.html", "0.9", "weekly"),
+    ("o-nas.html", "0.8", "monthly"),
+    ("kontakt.html", "0.8", "monthly"),
+    ("zasebnost.html", "0.3", "yearly"),
+    ("piskotki.html", "0.3", "yearly"),
+    ("pravno-obvestilo.html", "0.3", "yearly"),
+]
+
+sitemap_lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for page, prio, freq in pages:
+    loc_page = "" if page == "index.html" else page
+    sitemap_lines.append(f"  <url>")
+    sitemap_lines.append(f"    <loc>https://keramika-alea.si/{loc_page}</loc>")
+    sitemap_lines.append(f"    <changefreq>{freq}</changefreq>")
+    sitemap_lines.append(f"    <priority>{prio}</priority>")
+    sitemap_lines.append(f"  </url>")
+sitemap_lines.append("</urlset>")
+
+open(os.path.join(BASE, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sitemap_lines))
+print("sitemap.xml uspešno generiran")

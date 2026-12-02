@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap dodajte po objavi domene, npr.:
-# Sitemap: https://vasa-domena.si/sitemap.xml
+Sitemap: https://keramika-alea.si/sitemap.xml
